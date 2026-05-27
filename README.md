@@ -6,21 +6,45 @@
 
 ## 🚀 一键安装
 
-### Windows（PowerShell）
+需要先装 [Node.js](https://nodejs.org/)（多数开发者已经装了，没装的话官网下载 LTS 版即可）。
 
+任何系统（Windows / Mac / Linux 通用）：
+
+```bash
+npx -y skills add zhangfac-888/Electronic-Commerce -g --all
+```
+
+复制一行回车 → 自动安装所有 Skills 到 `~/.claude/skills/` → 完成。
+
+> **关于 `skills` 命令**：这是 Vercel Labs 出的 [Skills 包管理器](https://github.com/vercel-labs/skills)，
+> 一个工具管所有 Skills（add / remove / update / list），相当于 Skills 界的 npm。
+
+### 其他常用命令
+
+```bash
+# 更新到最新版（保留经验库数据）
+npx -y skills update -g
+
+# 看已安装的 Skills
+npx -y skills list
+
+# 移除
+npx -y skills remove -s 详情页架构师 -g
+```
+
+### 备选方案：如果没有 Node.js
+
+提供两个备份脚本，无需 Node.js：
+
+**Windows PowerShell**
 ```powershell
 iwr https://raw.githubusercontent.com/zhangfac-888/Electronic-Commerce/main/install.ps1 | iex
 ```
 
-### Mac / Linux / Git-Bash
-
+**Mac / Linux / Git-Bash**
 ```bash
 curl -fsSL https://raw.githubusercontent.com/zhangfac-888/Electronic-Commerce/main/install.sh | bash
 ```
-
-复制一行回车 → 自动下载 + 解压到 `~/.claude/skills/` → 完成。
-
-> **更新到最新版**：再跑一次同样命令即可。脚本会自动**保留经验库数据**（`data/经验库.md`），覆盖更新方法论部分。
 
 ---
 
